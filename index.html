@@ -21,7 +21,7 @@
         <main>
             <form id="prompt-form">
                 
-                <div class="accordion-item expanded">
+                <section class="accordion-item expanded">
                     <h2 class="accordion-header">I. Objetivo Principal do Conteúdo</h2>
                     <div class="accordion-content">
                         <div class="form-group">
@@ -29,9 +29,9 @@
                             <textarea id="objetivoPrincipal" name="objetivoPrincipal" rows="3" placeholder="Ex: Gerar um desafio matemático para alunos do ensino médio." aria-label="Objetivo Principal do Conteúdo"></textarea>
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <div class="accordion-item">
+                <section class="accordion-item">
                     <h2 class="accordion-header">II. Disciplina</h2>
                     <div class="accordion-content">
                         <div class="form-group">
@@ -39,9 +39,9 @@
                             <select id="disciplina" name="disciplina" aria-label="Disciplina"></select>
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <div class="accordion-item">
+                <section class="accordion-item">
                     <h2 class="accordion-header">III. Tópico/Conteúdo Específico</h2>
                     <div class="accordion-content">
                         <div class="form-group">
@@ -50,9 +50,9 @@
                             <p class="help-text">Seja o mais específico possível para melhores resultados. Ex: 'Funções de Primeiro Grau e suas aplicações no cotidiano' para Matemática, ou 'Uso da crase em adjuntos adverbiais' para Língua Portuguesa.</p>
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <div class="accordion-item">
+                <section class="accordion-item">
                     <h2 class="accordion-header">IV. Tipo de Recurso/Formato</h2>
                     <div class="accordion-content">
                         <div class="form-group">
@@ -235,9 +235,9 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <div class="accordion-item">
+                <section class="accordion-item">
                     <h2 class="accordion-header">V. Público Alvo (Opcional)</h2>
                     <div class="accordion-content">
                         <div class="form-group">
@@ -245,9 +245,9 @@
                             <input type="text" id="publicoAlvo" name="publicoAlvo" placeholder="Ex: Estudantes do 7º ano do Ensino Fundamental, Iniciantes em programação." aria-label="Público Alvo">
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <div class="accordion-item">
+                <section class="accordion-item">
                     <h2 class="accordion-header">VI. Metodologia de Ensino (Opcional)</h2>
                     <div class="accordion-content">
                         <div class="form-group">
@@ -256,9 +256,9 @@
                             <p class="help-text">Indique a abordagem pedagógica que gostaria que o conteúdo refletisse.</p>
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <div class="accordion-item">
+                <section class="accordion-item">
                     <h2 class="accordion-header">VII. Detalhes Adicionais / Requisitos Finais</h2>
                     <div class="accordion-content">
                         <div class="form-group">
@@ -278,7 +278,7 @@
                             <select id="formatoSaida" name="formatoSaida" aria-label="Formato de Saída Desejado do Conteúdo Gerado"></select>
                         </div>
                     </div>
-                </div>
+                </section>
                 
                 <div class="button-group">
                     <button type="button" id="generate-prompt-btn" aria-label="Gerar Prompt">Gerar Prompt</button>
@@ -286,12 +286,12 @@
                 </div>
             </form>
 
-            <div id="generated-prompt-container" class="hidden-section">
+            <section id="generated-prompt-container" class="hidden-section">
                 <h2>Prompt Gerado</h2>
                 <textarea readonly id="generated-prompt-area" aria-label="Prompt Gerado"></textarea>
                 <button type="button" id="copy-prompt-btn" aria-label="Copiar Prompt Gerado">Copiar Prompt</button>
                 <p id="copy-success-msg" aria-live="polite"></p>
-            </div>
+            </section>
         </main>
         <footer>
             <p>&copy; 2025 Nexus Prompt Crafter. Inspirando a educação do futuro.</p>
