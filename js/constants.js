@@ -52,3 +52,59 @@ export const STEAM_COMPONENTS_OPTIONS = [
     { value: "Arts", label: "Arts (Artes)" },
     { value: "Mathematics", label: "Mathematics (Matemática)" },
 ];
+export const RACAS_OPTIONS = [
+    { value: "Humano", label: "Humano" },
+    { value: "Elfo", label: "Elfo" },
+    { value: "Anão", label: "Anão" },
+    { value: "Halfling", label: "Halfling" },
+    { value: "Draconato", label: "Draconato" },
+    { value: "Gnomo", label: "Gnomo" },
+    { value: "Meio-Elfo", label: "Meio-Elfo" },
+    { value: "Meio-Orc", label: "Meio-Orc" },
+    { value: "Tiefling", label: "Tiefling" },
+];
+
+export const CLASSES_OPTIONS = [
+    { value: "Bárbaro", label: "Bárbaro" },
+    { value: "Bardo", label: "Bardo" },
+    { value: "Clérigo", label: "Clérigo" },
+    { value: "Druida", label: "Druida" },
+    { value: "Guerreiro", label: "Guerreiro" },
+    { value: "Monge", label: "Monge" },
+    { value: "Paladino", label: "Paladino" },
+    { value: "Patrulheiro", label: "Patrulheiro" },
+    { value: "Ladino", label: "Ladino" },
+    { value: "Feiticeiro", label: "Feiticeiro" },
+    { value: "Bruxo", label: "Bruxo" },
+    { value: "Mago", label: "Mago" },
+];
+
+export const ALINHAMENTOS_OPTIONS = [
+    { value: "Leal Bom", label: "Leal Bom" },
+    { value: "Neutro Bom", label: "Neutro Bom" },
+    { value: "Caótico Bom", label: "Caótico Bom" },
+    { value: "Leal Neutro", label: "Leal Neutro" },
+    { value: "Neutro", label: "Neutro" },
+    { value: "Caótico Neutro", label: "Caótico Neutro" },
+    { value: "Leal Mau", label: "Leal Mau" },
+    { value: "Neutro Mau", label: "Neutro Mau" },
+    { value: "Caótico Mau", label: "Caótico Mau" },
+];
+
+export const TRACOS_PERSONALIDADE = [
+    "Corajoso", "Covarde", "Curioso", "Cauteloso", "Carismático", "Tímido",
+    "Sábio", "Ingênuo", "Leal", "Traiçoeiro", "Generoso", "Avarento",
+    "Calmo", "Irritadiço", "Otimista", "Pessimista", "Focado", "Distraído"
+];
+
+export const NOMES_POR_RACA = {
+    "Humano": ["Aldus", "Beric", "Cael", "Doran", "Elara", "Fiora", "Gareth", "Halia"],
+    "Elfo": ["Aelar", "Faen", "Galinndan", "Ilphelkiir", "Lia", "Mialee", "Naivara", "Sariel"],
+    "Anão": ["Adrik", "Baern", "Dain", "Eberk", "Falkrunn", "Gunnloda", "Hlin", "Kathra"],
+    "Halfling": ["Alton", "Cade", "Eldon", "Garret", "Lyle", "Milo", "Osborn", "Roscoe"],
+    "Draconato": ["Arjhan", "Balasar", "Bharash", "Donaar", "Ghesh", "Heskan", "Kriv", "Medrash"],
+    "Gnomo": ["Alston", "Alvyn", "Boddynock", "Brocc", "Burgell", "Dimble", "Eldon", "Erky"],
+    "Meio-Elfo": ["Aseir", "Bardeid", "Haseid", "Khemed", "Mehmen", "Sudeiman", "Zasheir"],
+    "Meio-Orc": ["Dench", "Feng", "Gell", "Henk", "Holg", "Imsh", "Keth", "Krusk"],
+    "Tiefling": ["Akmenos", "Amnon", "Barakas", "Damakos", "Ekemon", "Iados", "Kairon", "Leucis"],
+};
