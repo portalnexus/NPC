@@ -117,3 +117,13 @@ export function formatPrompt(data) {
 
     return promptLines.join('\n').trim();
 }
+
+export function rollDice(sides) {
+    return Math.floor(Math.random() * sides) + 1;
+}
+
+export function getRandomAttribute(array) {
+    if (!array || array.length === 0) return null;
+    const index = Math.floor(Math.random() * array.length);
+    return array[index];
+}
